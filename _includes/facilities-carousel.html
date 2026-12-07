@@ -3,7 +3,7 @@
   <div class="carousel-inner">
     {% for image in images %}
     <div class="item{% if forloop.first %} active{% endif %}" role="group" aria-roledescription="slide" aria-label="{{ forloop.index }} of {{ images.size }}">
-      <img{% if image.fit == "contain" %} class="carousel-image-contain"{% endif %} src="{{ include.directory | append: image.image | relative_url | uri_escape }}" alt="{% if image.eyebrow %}{{ image.eyebrow | escape }}: {% endif %}{{ image.title | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %} decoding="async">
+      <img{% if image.fit == "contain" %} class="carousel-image-contain"{% endif %}{% if image.position %} style="object-position: {{ image.position | escape }};"{% endif %} src="{{ include.directory | append: image.image | relative_url | uri_escape }}" alt="{% if image.eyebrow %}{{ image.eyebrow | escape }}: {% endif %}{{ image.title | escape }}"{% unless forloop.first %} loading="lazy"{% endunless %} decoding="async">
       <div class="carousel-caption">
         {% if image.eyebrow %}<span>{{ image.eyebrow | escape }}</span>{% endif %}
         <h3>{{ image.title | escape }}</h3>
