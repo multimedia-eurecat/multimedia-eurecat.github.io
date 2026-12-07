@@ -122,24 +122,29 @@
 .facilities-carousel .carousel-indicators {
   position: static;
   display: flex;
-  flex-wrap: wrap;
+  flex: 0 1 auto;
+  flex-wrap: nowrap;
   align-items: center;
+  min-width: 0;
   width: auto;
   margin: 0;
   text-align: left;
 }
 
 .facilities-carousel .carousel-indicators li {
+  flex: 0 1 24px;
+  min-width: 0;
   width: 24px;
   height: 24px;
   margin: 0;
   text-indent: 0;
   background: transparent;
   border: 0;
-  transition: width 0.25s ease;
+  transition: width 0.25s ease, flex-basis 0.25s ease;
 }
 
 .facilities-carousel .carousel-indicators li.active {
+  flex: 0 0 44px;
   width: 44px;
 }
 
@@ -156,7 +161,7 @@
 .facilities-carousel .carousel-indicators button::after {
   content: "";
   display: block;
-  width: calc(100% - 8px);
+  width: 75%;
   height: 3px;
   margin: auto;
   background: rgba(255, 255, 255, 0.35);
@@ -165,6 +170,7 @@
 }
 
 .facilities-carousel .carousel-indicators .active button::after {
+  width: calc(100% - 8px);
   background: #216877;
 }
 
