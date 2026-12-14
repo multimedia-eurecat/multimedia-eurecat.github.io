@@ -3,10 +3,10 @@
 studio:
   - image: Diapositiva1.jpeg
     eyebrow: 3D Audio Laboratory
-    title: 3D Recording and Post-Production Room
+    title: Recording and Post-Production Room
   - image: Diapositiva2.jpeg
     eyebrow: 3D Audio Laboratory
-    title: 3D Recording and Post-Production Room
+    title: Recording and Post-Production Room
   - image: Diapositiva3.jpeg
     eyebrow: 3D Audio Laboratory
     title: Control Room
@@ -52,18 +52,12 @@ installations:
   - image: Diapositiva8.jpeg
     eyebrow: Sónar Festival, Barcelona
     title: Zero Gravity Band
-  - image: Diapositiva9.jpeg
-    eyebrow: Sónar Festival, Barcelona
-    title: Zero Gravity Band
-  - image: Diapositiva10.jpeg
-    eyebrow: Sónar Festival, Barcelona
-    title: Zero Gravity Band
   - image: Diapositiva11.jpeg
     eyebrow: Metrica Ibiza Recording Studio
-    title: Metrica Control Room
+    title: Control Room
   - image: Diapositiva12.jpeg
     eyebrow: Metrica Ibiza Recording Studio
-    title: Metrica Recording and 3D Audio Room
+    title: Recording and 3D Audio Room
   - image: Diapositiva13.jpeg
     eyebrow: The Oracle by Dan Ghenacia
     title: 3D Sound and Light Installation

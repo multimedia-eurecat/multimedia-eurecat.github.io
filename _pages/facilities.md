@@ -33,7 +33,8 @@ permalink: /facilities/
     <div class="section-heading facilities-section-heading">
       <h2 id="demos"><a href="#demos">Spatial Audio Demos</a></h2>
     </div>
-    <p class="facilities-audio-note">Use headphones for all 3D audio listening experiences.</p>
+    <p class="facilities-description">We create immersive audio productions tailored to each project, combining sound design, spatial audio, and music. We can manage the entire creative process, from designing the sonic experience to music composition and production. The music can be original, generative, or interactive, adapting in real time to user behavior, the environment, or other project data. Below you can find some examples that were generated in the past for different projects let it be productions, audiobooks, meditation apps, music or soundscapes.</p>
+    <p class="facilities-audio-note">Please use headphones for all audio listening experiences.</p>
     <div id="facilities-audio-widgets" class="facilities-audio-grid">
       {% for playlist in site.data.facilities_audio.playlists %}
       <section class="facilities-audio-player" aria-label="{{ playlist.title | escape }}">
